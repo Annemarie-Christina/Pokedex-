@@ -11,14 +11,20 @@
 <body>
      <header class="nav-header">
       <div class="nav-wrapper">
+        <div class="logo">
           <img src="./assets/Poke-ball.png" />
-          <h1 class="brand-text">Pokedex</h1>
+          <h1>Pokedex</h1>
       </div>
+      <div class="search-box">
+        <input type="text" placeholder="Find a Pokemon..." />
+        <button>Search</button>
+      </div>
+    </div>
     </header>
 
     <main>
         <div id="pokemonname"></div>
-        <button onclick="loadMore()">Load More</button>
+        <button onclick="loadMore()">Loading...</button>
     </main>
 
     <script src="./script.js"></script>
