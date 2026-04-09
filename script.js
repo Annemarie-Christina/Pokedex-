@@ -7,7 +7,7 @@ async function loadBulbasaur() {
 
  function renderPokemon(pokemon) {
     let container = document.getElementById("pokemonname");
-    let types = pokemon.types[0].type.name;
+    let type = pokemon.types[0].type.name;
 
     container.innerHTML = `
     <div class="pokemon-card ${type}">

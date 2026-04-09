@@ -13,7 +13,7 @@
   height: 250px;
   padding: 20px;
   border-radius: 20px;
-  color: white;
+  color:white;
   position: relative;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
   overflow: hidden;
@@ -54,5 +54,20 @@
   border-radius: 20px;
   background-color: rgba(255, 255, 255, 0.25);
   margin-right: 5px;
-  font-size: 12px;
+
+}
+.nav-header {
+  height: 90px;
+   background-color: #170e29;
+}
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+}
+.nav-wrapper img {
+  width: 70px;
+  padding-top: 20px;
+  padding-right: 30px;
 }
