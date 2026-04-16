@@ -1,22 +1,27 @@
-* {
+html, body{
   margin: 0;
   padding: 0;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #2d3441;;
 }
 
 .pokemon-card img {
-  width: 150px;
-  position: absolute;
+  width: 100%;
+  height: 180px;
+object-fit: contain;
 }
 .pokemon-card {
   width: 250px;
-  height: 250px;
+  height: 320px;
   padding: 20px;
   border-radius: 20px;
   color:white;
   position: relative;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 .pokemon-card h2 {
   color: white;
@@ -31,9 +36,7 @@
   justify-content: center;
   margin-top: 40px;
 }
-.grass {
-  background-color: #78c850;
-}
+
 .card-header {
   display: flex;
   justify-content: space-between;
@@ -57,8 +60,9 @@
 
 }
 .nav-header {
-  height: 90px;
-  background-color: #170e29;
+  height: 70px;
+  background-color: #1e293b;
+  background: linear-gradient(90deg,#1f2a38, #2c3e50);
   display: flex;
   align-items: center;
   padding: 20px 60px;
@@ -66,14 +70,20 @@
 .nav-wrapper {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 10px;
   color: white;
-  font-size: 30px;
+  font-size: 25px;
 }
 .nav-wrapper img {
   width: 70px;
   padding-top: 10px;
   padding-right: 30px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .search-box {
@@ -89,11 +99,176 @@
 }
 .search-box button {
   padding: 10px;
-  border-radius: 8px;
+  border-radius: 10px;
   border: none;
-  background: #4ade80;
+  background:#6b7289;
   font-weight: bold;
 }
 .search-box button:hover {
   background: whitesmoke;
+}
+#pokemonname {
+  grid-template-columns: repeat(4, 300px);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding: min(3em, 8%) 5px;
+  background-color: #2d3441;
+}
+.loading-btn {
+    padding: 15px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    color: #6b7289;
+    text-transform: uppercase;
+    border-radius: 6px;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+}
+.loading-btn:hover {
+    background-color: #6b7289;
+    color: white;
+    transform: scale(1.1);
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ 
+}
+.overlay{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999;
+}
+.overlay-content {
+  background: rgba(30, 41, 59, 0.9);
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  max-width: 90%;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+.overlay-content img {
+  width: 250px;
+  display: block;
+  margin: 0 auto;
+}                
+
+.overlay-content p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+.done {
+  display: none;
+}
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: contain;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background-color: #ff3b2f;
+  color: white;
+}
+.close-btn:hover {
+  background-color: #ff3b2f;
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+.grass {
+  background-color: #78c850;
+}
+.fire {
+  background-color: orange;
+}
+.water {
+  background-color: rgb(121, 165, 231);
+}
+.poison {
+  background-color: purple;
+}
+.bug {
+  background-color: yellow;
+}
+.normal {
+  background-color: gray;
+}
+.ground {
+  background-color: #ca8a04;
+}
+.electric {
+  background-color: #facc15;
+}
+.fairy {
+  background-color: #f9a8d4;
+}
+.rock {
+  background-color: #a16207;
+}
+.water {
+  background-color: #3b82f6;
+}
+.fighting {
+  background-color: #dc2626;
+}
+.steel {
+  background-color: #9ca3af;
+}
+.dark {
+  background-color: #374151;
+}
+.ice {
+  background-color: #67e8f9;
+}
+.dragon {
+  background-color: #7c3aed;
+}
+.ghost {
+  background-color: #6b21a8;
+}
+.rock {
+  background-color: #a16207;
+}
+.psychic {
+  background-color: #f472b6;
+}
+.flying {
+  background-color: #60a5fa;
+}
+.arrow {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 50%;
+  object-fit: contain;
+  cursor: pointer;
+}
+.arrow:hover {
+  transform: scale(1.2);
+}
+.img-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
 }

@@ -15,16 +15,22 @@
           <img src="./assets/Poke-ball.png" />
           <h1>Pokedex</h1>
       </div>
+      </div>
       <div class="search-box">
-        <input type="text" placeholder="Find a Pokemon..." />
-        <button>Search</button>
+        <input id="searchInput" type="text" placeholder="Find a Pokemon..." onkeyup="searchPokemon()" />
+        <button onclick="searchPokemon()">Search</button>
       </div>
     </div>
     </header>
 
     <main>
         <div id="pokemonname"></div>
-        <button onclick="loadMore()">Loading...</button>
+        <div id="pokemonoverlay" class="overlay done">
+            <div class="overlay-content">
+                <div id="overlayContent"></div>
+                </div>
+            </div>
+        <button class="loading-btn" onclick="loadMore()">Loading...</button>
     </main>
 
     <script src="./script.js"></script>
