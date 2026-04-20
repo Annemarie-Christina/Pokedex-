@@ -1,6 +1,7 @@
 html, body{
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #2d3441;
 
@@ -165,7 +166,7 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  
+
    
 }
 .overlay-content img {
@@ -232,16 +233,19 @@ main {
   margin-top: 30px;
   padding-right: 20px;
 }
+
 @media screen and (max-width: 1024px) {
+.nav-header {
+  align-items: center;
+  gap: 15px;
+  }
 .overlay-content {
-  width: 90%;
   max-width: 400px;
-  padding: 20px;
+  display: flex;
 }
 .pokemon-img {
   width: 180px;
   height: auto;
-  display: block;
   margin: 0 auto;
 }
 .img-navigation {
@@ -257,24 +261,78 @@ main {
   font-size: 16px;
 }
 }
-@media screen and (max-width: 600px) {
-  .overlay-content {
-   width: 100%;
-   height: 80%;
-   padding: 20px;
-  
+
+@media screen and (max-width: 768px) {
+.nav-header {
+  flex-direction: column;
+  height: auto;
+  padding: 15px 20px;
+  align-items: center;
+  gap: 0;
+  }
+.overlay{
+    padding: 20px 0px 20px 0px;
+  }
+.overlay-content {
+  width: 100%;
+  height: auto;
+  margin: 20px;
+
+  }
+.logo {
+    font-size: 20px!important;
   }
 .overlay {
   background: rgba(0, 0, 0, 0.7);
 }
 .pokemon-img {
-  width: 150px;
-  margin: 20px auto;
+  width: 140px;
+  height: auto;
 }
+.overlay-content p {
+  font-size: 13px;
 }
-@media screen and (min-width: 320px) {
-  .pokemon-card {
-    width: 100%;
+.nav-wrapper img {
+  width: 50px;
+  padding-top: 5px;
+  padding-right: 10px;
+}
+.img-navigation {
+  position: relative;
+  width: 100%;
+  display:flex;
+  justify-content: center;
+}
+.arrow.left {
+  left: 10px;
+}
+.arrow.right {
+  left: 10px;
+}
+.close-btn {
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
+}
+.search-box input {
+  width: 100%;
 
-  }
+}
+}
+@media (max-width: 480px) {
+  
+.overlay-content {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 20px auto;
+  padding: 15px;
+  box-sizing: border-box;
+}
+.overlay-content h2 {
+  font-size: 20px;
+}
+.overlay-content p {
+  font-size: 14px;
+}
 }
