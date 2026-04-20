@@ -1,0 +1,60 @@
+.grass {
+  background-color: #78c850;
+}
+.fire {
+  background-color: orange;
+}
+.water {
+  background-color: rgb(121, 165, 231);
+}
+.poison {
+  background-color: purple;
+}
+.bug {
+  background-color: yellow;
+}
+.normal {
+  background-color: gray;
+}
+.ground {
+  background-color: #ca8a04;
+}
+.electric {
+  background-color: #facc15;
+}
+.fairy {
+  background-color: #f9a8d4;
+}
+.rock {
+  background-color: #a16207;
+}
+.water {
+  background-color: #3b82f6;
+}
+.fighting {
+  background-color: #dc2626;
+}
+.steel {
+  background-color: #9ca3af;
+}
+.dark {
+  background-color: #374151;
+}
+.ice {
+  background-color: #67e8f9;
+}
+.dragon {
+  background-color: #7c3aed;
+}
+.ghost {
+  background-color: #6b21a8;
+}
+.rock {
+  background-color: #a16207;
+}
+.psychic {
+  background-color: #f472b6;
+}
+.flying {
+  background-color: #60a5fa;
+}

@@ -2,7 +2,8 @@ html, body{
   margin: 0;
   padding: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #2d3441;;
+  background-color: #2d3441;
+
 }
 
 .pokemon-card img {
@@ -160,13 +161,17 @@ main {
   max-width: 90%;
   position: relative;
   box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+   
 }
 .overlay-content img {
-  width: 250px;
-  display: block;
-  margin: 0 auto;
-}                
-
+  height: 200px;
+}
+          
 .overlay-content p {
   margin: 10px 0;
   line-height: 1.5;
@@ -195,73 +200,21 @@ main {
   transform: scale(1.1);
   transition: 0.2s;
 }
-.grass {
-  background-color: #78c850;
-}
-.fire {
-  background-color: orange;
-}
-.water {
-  background-color: rgb(121, 165, 231);
-}
-.poison {
-  background-color: purple;
-}
-.bug {
-  background-color: yellow;
-}
-.normal {
-  background-color: gray;
-}
-.ground {
-  background-color: #ca8a04;
-}
-.electric {
-  background-color: #facc15;
-}
-.fairy {
-  background-color: #f9a8d4;
-}
-.rock {
-  background-color: #a16207;
-}
-.water {
-  background-color: #3b82f6;
-}
-.fighting {
-  background-color: #dc2626;
-}
-.steel {
-  background-color: #9ca3af;
-}
-.dark {
-  background-color: #374151;
-}
-.ice {
-  background-color: #67e8f9;
-}
-.dragon {
-  background-color: #7c3aed;
-}
-.ghost {
-  background-color: #6b21a8;
-}
-.rock {
-  background-color: #a16207;
-}
-.psychic {
-  background-color: #f472b6;
-}
-.flying {
-  background-color: #60a5fa;
-}
+
 .arrow {
+  position: relative;
   width: 40px;
   height: 40px;
   padding: 10px;
   border-radius: 50%;
   object-fit: contain;
   cursor: pointer;
+}
+.arrow.left {
+  left: 10px;
+}
+.arrow.right {
+  right: 10px;
 }
 .arrow:hover {
   transform: scale(1.2);
@@ -271,4 +224,57 @@ main {
   align-items: center;
   justify-content: center;
   gap: 20px;
+}
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: whitesmoke;
+  margin-top: 30px;
+  padding-right: 20px;
+}
+@media screen and (max-width: 1024px) {
+.overlay-content {
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+}
+.pokemon-img {
+  width: 180px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.img-navigation {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn {
+  width: 35px;
+  height: 35px;
+  font-size: 16px;
+}
+}
+@media screen and (max-width: 600px) {
+  .overlay-content {
+   width: 100%;
+   height: 80%;
+   padding: 20px;
+  
+  }
+.overlay {
+  background: rgba(0, 0, 0, 0.7);
+}
+.pokemon-img {
+  width: 150px;
+  margin: 20px auto;
+}
+}
+@media screen and (min-width: 320px) {
+  .pokemon-card {
+    width: 100%;
+
+  }
 }
