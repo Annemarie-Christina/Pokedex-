@@ -11,7 +11,7 @@
   background-color: purple;
 }
 .bug {
-  background-color: yellow;
+  background-color: #9c9c36
 }
 .normal {
   background-color: gray;
@@ -20,7 +20,7 @@
   background-color: #ca8a04;
 }
 .electric {
-  background-color: #facc15;
+  background-color: #bba23f
 }
 .fairy {
   background-color: #f9a8d4;
@@ -41,7 +41,7 @@
   background-color: #374151;
 }
 .ice {
-  background-color: #67e8f9;
+  background-color: #0eb6cc
 }
 .dragon {
   background-color: #7c3aed;

@@ -1,16 +1,6 @@
- function renderPokemon(pokemon) {
-    let container = document.getElementById("pokemonname");
-    let mainType = pokemon.types[0]?.type?.name || "default";
-    let types = "";
-    for (let i = 0; i < pokemon.types.length; i++) {
-        types += pokemon.types[i].type.name;
-        if (i <pokemon.types.length - 1) {
-            types += ",";
-        }
-    }
-
-    container.innerHTML += `
-    <div class ="pokemon-card ${mainType}" onclick ="openOverlay(${pokemon.id})">
+ function getPokemonCardTemplate(pokemon, mainType, types, index) {
+  return `
+    <div class ="pokemon-card ${mainType}" onclick ="openOverlay(${index})">
         <h2>#${pokemon.id} ${pokemon.name.charAt(0).toUpperCase() + pokemon.name.slice(1)}</h2>
         <img src="${pokemon.sprites.other['official-artwork'].front_default}">
         <p>Type: ${types}</p>
@@ -19,14 +9,14 @@
  }
 loadMore();
 
-  function getDialogInnerHTML(pokemon) {
+  function getDialogInnerHTML(pokemon, index) {
     return `
     <div class="overlay-box">
      <span class="close-btn" onclick="closeOverlay()">X</span>
      <div class="img-navigation">
-      <img src="./assets/left.png" class="arrow" onclick="prevPokemon(${pokemon.id})">
+      <img src="./assets/left.png" class="arrow" onclick="prevPokemon(${index})">
       <img class="pokemon-img" src="${pokemon.sprites.other['official-artwork'].front_default}">
-      <img src="./assets/right.png" class="arrow" onclick="nextPokemon(${pokemon.id})">
+      <img src="./assets/right.png" class="arrow" onclick="nextPokemon(${index})">
       </div> 
 
     <h2>#${pokemon.id} ${pokemon.name}</h2>
